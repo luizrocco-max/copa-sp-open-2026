@@ -1,5 +1,5 @@
 {
- "fundoAcumulado": 304600,
+ "fundoAcumulado": 305500,
  "patrocinio": 130000,
  "totalParticipantes": 220,
  "etapasComResultado": 13,
@@ -74,30 +74,30 @@
   20100,
   18750,
   19800,
-  16800,
-  15600,
+  16950,
+  15750,
   13500,
   13800,
   10500,
-  9000,
+  9150,
   10500,
-  10200,
-  7650,
+  10350,
+  7950,
   8400
  ],
  "stageParticipants": [
   134,
   125,
   132,
-  112,
-  104,
+  113,
+  105,
   90,
   92,
   70,
-  60,
+  61,
   70,
-  68,
-  51,
+  69,
+  53,
   56
  ],
  "athletes": [
@@ -2319,12 +2319,10 @@
      "presencial": false
     },
     {
-     "score": null,
-     "presencial": false
+     "score": 14
     },
     {
-     "score": null,
-     "presencial": false
+     "score": 15
     },
     {
      "score": 14,
@@ -2345,8 +2343,7 @@
      "presencial": true
     },
     {
-     "score": null,
-     "presencial": false
+     "score": 12
     },
     {
      "score": null,
@@ -3003,8 +3000,8 @@
      "score": 18
     },
     {
-     "score": null,
-     "presencial": false
+     "score": 17,
+     "presencial": true
     },
     {
      "score": 17,
@@ -4516,7 +4513,8 @@
      "presencial": true
     },
     {
-     "score": 17
+     "score": 17,
+     "presencial": true
     }
    ]
   },
@@ -4775,8 +4773,7 @@
      "presencial": true
     },
     {
-     "score": null,
-     "presencial": false
+     "score": 16
     },
     {
      "score": 16,
@@ -4786,8 +4783,8 @@
      "score": 11
     },
     {
-     "score": null,
-     "presencial": false
+     "score": 15,
+     "presencial": true
     },
     {
      "score": 14,
