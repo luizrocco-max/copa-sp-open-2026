@@ -93,6 +93,16 @@
   .inscbar .tt{font-size:17px;font-weight:700}
   .inscbar .sb{color:var(--muted);font-size:13px;margin-top:2px;line-height:1.4}
   .inscbar .cnt{margin-top:6px;font-size:13px} .inscbar .cnt b{color:var(--accent2);font-size:15px}
+  /* premiação e resultados da Grande Final (links para o LiveClays) */
+  .premres{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:linear-gradient(90deg,rgba(245,197,24,.14),var(--panel));border:1px solid var(--yellow-strong);border-radius:12px;padding:14px 16px;margin:18px 0}
+  .premres .ico{font-size:26px;flex:0 0 auto}
+  .premres .tx{flex:1 1 260px;min-width:0}
+  .premres .tt{font-size:17px;font-weight:700}
+  .premres .sb{color:var(--muted);font-size:13px;margin-top:2px;line-height:1.4}
+  .premres .bts{display:flex;gap:8px;flex-wrap:wrap}
+  .premres .bt{background:var(--panel2);border:1px solid var(--line);color:var(--txt);font-weight:700;font-size:14px;padding:10px 14px;border-radius:10px;text-decoration:none;white-space:nowrap}
+  .premres .bt.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+  @media (max-width:640px){ .premres .bts{flex:1 1 100%} .premres .bt{flex:1 1 100%;text-align:center;white-space:normal} }
   .inscbtn{flex:0 0 auto;background:var(--accent);color:#fff;font-weight:700;font-size:15px;padding:11px 18px;border-radius:10px;text-decoration:none;white-space:nowrap}
   .inscbtn:hover{filter:brightness(1.12)}
   .cotalink{color:var(--accent2);font-weight:700;white-space:nowrap}
@@ -544,6 +554,12 @@
   </div>
 
   <div class="inscbar" id="inscBar" style="display:none"></div>
+
+  <div class="premres" id="premRes">
+    <span class="ico">💰</span>
+    <div class="tx"><div class="tt">Premiação e resultados</div><div class="sb">Premiação da Grande Final, já definida em parte. Os desempates e a Majorança serão divulgados ao longo da prova. Acompanhe ao vivo pelo LiveClays.</div></div>
+    <div class="bts"><a class="bt pri" href="https://liveclays.com/premiacao.html" target="_blank" rel="noopener">Premiação e disputas ↗</a><a class="bt" href="https://liveclays.com/ao-vivo/mw2pnqq9e4ea6a" target="_blank" rel="noopener">Resultado ao vivo da Grande Final ↗</a></div>
+  </div>
 
   <div class="kpis" id="kpis"></div>
   <div class="infocards" id="infocards"></div>
